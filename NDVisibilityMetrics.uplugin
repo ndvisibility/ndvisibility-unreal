@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "NDVisibility Custom Metrics",
+  "Description": "Official Unreal Engine 5 C++ and Blueprint SDK for sending batched, idempotent custom game metrics to NDVisibility (https://www.ndvisibility.com).",
+  "Category": "Analytics",
+  "CreatedBy": "NDVisibility",
+  "CreatedByURL": "https://www.ndvisibility.com",
+  "DocsURL": "https://www.ndvisibility.com/developers/custom-metrics",
+  "MarketplaceURL": "",
+  "SupportURL": "https://github.com/ndvisibility/ndvisibility-unreal/issues",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "NDVisibilityMetrics",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
